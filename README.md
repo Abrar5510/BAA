@@ -1,5 +1,9 @@
 # Multi Agent Demo
 
+An earlier variant of the Coral Protocol demo in
+[Autonomus-Buisness](https://github.com/Abrar5510/Autonomus-Buisness). Unfinished and not run end to end:
+`frontend/package.json` is empty, so the frontend does not install.
+
 > [!TIP]
 > Updated for Coral Server v1
 
