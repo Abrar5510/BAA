@@ -1,3 +1,6 @@
 [submodule "coral-server"]
 	path = coral-server
 	url = https://github.com/Coral-Protocol/coral-server.git
+[submodule "agents/autogpt/AutoGPT"]
+	path = agents/autogpt/AutoGPT
+	url = https://github.com/Significant-Gravitas/AutoGPT.git
