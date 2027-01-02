@@ -1,4 +1,3 @@
-import urllib.parse
 from dotenv import load_dotenv
 import os
 import json
@@ -46,7 +45,7 @@ def load_config() -> Dict[str, Any]:
         "base_url": os.getenv("BASE_URL")
     }
     
-    print(f"[VERBOSE] Configuration loaded:")
+    print("[VERBOSE] Configuration loaded:")
     print(f"[VERBOSE]   - runtime: {config['runtime']}")
     print(f"[VERBOSE]   - agent_id: {config['agent_id']}")
     print(f"[VERBOSE]   - model_name: {config['model_name']}")
@@ -206,7 +205,7 @@ async def create_agent(coral_tools: List[Any]) -> AgentExecutor:
     print("[VERBOSE] Chat prompt template created successfully")
 
     print("[VERBOSE] Initializing chat model...")
-    print(f"[VERBOSE] Model configuration:")
+    print("[VERBOSE] Model configuration:")
     print(f"[VERBOSE]   - model: {os.getenv('MODEL_NAME')}")
     print(f"[VERBOSE]   - provider: {os.getenv('MODEL_PROVIDER')}")
     print(f"[VERBOSE]   - api_key: {'***' if os.getenv('MODEL_API_KEY') else None}")
@@ -319,7 +318,7 @@ async def main():
                 print(f"[VERBOSE] Chat history formatted: {len(formatted_history)} characters")
                 
                 print("[VERBOSE] Invoking agent executor...")
-                print(f"[VERBOSE] Agent executor input:")
+                print("[VERBOSE] Agent executor input:")
                 print(f"[VERBOSE]   - user_input: {user_input}")
                 print(f"[VERBOSE]   - chat_history length: {len(formatted_history)} chars")
                 
